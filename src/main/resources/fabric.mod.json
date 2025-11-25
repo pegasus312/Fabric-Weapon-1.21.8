@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "weaponmod",
+	"version": "${version}",
+	"name": "Weapon Mod",
+	"description": "This mod adds new weapons to Minecraft",
+	"authors": [
+		"Pegasus!"
+	],
+	"contact": {
+		"homepage": "https://pegasus.net/",
+		"sources": "https://github.com/First-Mod/Weapon-Mod-1.21.8"
+	},
+	"license": "MIT",
+	"icon": "assets/weaponmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.pegasus.weaponmod.WeaponMod"
+		],
+		"fabric-datagen": [
+			"net.pegasus.weaponmod.WeaponModDataGenerator"
+		],
+      "client": [
+        "net.pegasus.weaponmod.WeaponModClient"
+      ]
+	},
+	"mixins": [
+		"weaponmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
